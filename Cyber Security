@@ -1,0 +1,27 @@
+A beginner cybersecurity project demonstrating network reconnaissance using Nmap on a Kali Linux virtual machine — simulating the first step a security analyst takes when assessing a network.
+
+## 📌 Project Overview
+
+| Field | Details |
+| *Skill Level* | Beginner |
+| *Domain* | Network Security / Ethical Hacking |
+| *Tools Used* | VirtualBox, Kali Linux, Nmap |
+| *Time to Complete* | ~2–3 hours |
+| *Status* | ✅ Completed |
+
+
+## 🎯 Objective
+
+To set up a personal cybersecurity home lab and perform network reconnaissance scans to:
+- Identify all active devices on a local network
+- Discover open ports and running services
+- Assess potential security risks
+- Document findings in a professional report format
+
+
+## 🛠️ Tools & Technologies
+
+| Tool | Version | Purpose |
+| VirtualBox | Latest | Virtualization platform to host Kali Linux |
+| Kali Linux | 2024.x | Penetration testing OS |
+| Nmap | 7.x (included in Kali) | Network scanning and reconnaissance |
